@@ -2074,6 +2074,37 @@
       ],
       "best_for": "工坊模组长期自动蒸馏作业书：选批纪律、9 步流水线、档案骨架与防漏提交红线",
       "must_avoid": "反编译产物禁入 Git；退订欠账未清禁开新批"
+    },
+    "共享开发/模组制作经验库/workshop-distill/3851104026-DeepSpaceCompatPatch.md": {
+      "domains": [
+        "interop",
+        "architecture",
+        "workflow"
+      ],
+      "trust": "L3-distilled-source",
+      "capability": "0（无 Capabilities，靠 Prerequisites 白名单反射）",
+      "digest": "55 个 Prerequisites 换反射许可(缺失只 Warn 不拒载) + IsModRunning/FindTypeSafe/BindStatic 三段判空 + 运行时 harmony.Patch 返回 bool + L1冲突防护/L2数据桥/L3深度自动化分档 + 每模块 SafeInvoke + CommitPatchBatch 合并同方法补丁；430 处 Patch 调用、17 模块、12 开关。",
+      "must_avoid": "别把热路径反射成每帧调用(必须 BindStatic 成委托)；别用 [HarmonyPatch] 特性去补别的模组的类型(会变成硬引用+能力扫描看得见)；别在 Prerequisites 里当硬依赖用(缺失只 Warn)。",
+      "best_for": "做跨模组联动/兼容补丁前的架构范本；判断别人兼容模组为什么能扛版本变化",
+      "intent": [
+        "read-before-writing-compat-layer"
+      ]
+    },
+    "共享开发/模组制作经验库/workshop-distill/主流模组1.0.1.5更新姿势十一例.md": {
+      "domains": [
+        "interop",
+        "workflow",
+        "architecture"
+      ],
+      "trust": "L3-distilled-source",
+      "capability": "n/a",
+      "digest": "11 个 1.0.1.5 之后动过的模组横剖：GameVersions 六种写法(0.46D 判 Legacy 等于没写；1.0.1 / 1.0.1.* 都能过)；82 个工坊 DLL 扫描新 API 采纳率 0(对照 HarmonyLib=74/ModHelper=62)；新系统只有 HiddenStashHelper 被 3 个模组引用；结论是重编译+局部修补，没有 API 迁移。",
+      "must_avoid": "别写死 <GameVersions>1.0.1.5</GameVersions>(下个 hotfix 自己弹黄标)；别写 0.46D 冒充版本门(判 Legacy 被忽略)；别假设别人的模组会用新 API 配合你。",
+      "best_for": "决定自己模组的版本门写法；判断某个工坊模组有没有真的跟进本体更新",
+      "intent": [
+        "version-gate-reference",
+        "ecosystem-baseline"
+      ]
     }
   },
   "version": "2.0.0"

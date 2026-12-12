@@ -1,6 +1,6 @@
 # 工坊蒸馏知识｜二次提纯高密度速查卡（DISTILL_DIGEST）
 
-> **压缩源**：99 份工坊蒸馏档案（原始 35,376 行 / 涵盖 156 个独立工坊 ID）→ **金字塔两级提纯**（更新时间：`2026-11-28 07:58:56`）。
+> **压缩源**：101 份工坊蒸馏档案（原始 35,588 行 / 涵盖 165 个独立工坊 ID）→ **金字塔两级提纯**（更新时间：`2026-12-12 15:53:25`）。
 > **省 Token 用法**：先扫「零、12 条黄金定论」解决 90% 决策；需查独门案例再扫下方 1 行增量招式；需原版签名/行号直接跑 `python 工具库/kb-tools/kb_pipeline.py lookup "<词>" --read`。
 
 ## 零、二次蒸馏核心定论（16 批 170 模组 / ~193 万行源码共性提纯）
@@ -138,12 +138,14 @@
 - ⚠️[SleepLagOptimizer](<workshop-distill/3844377158-SleepLagOptimizer.md>)：过夜360次化学模拟；批处理标志须Prefix开+Finalizer关 ｜ **⚠️禁**：严禁抄其整段替换 RunNightlyChemicalSimulation（与所有同类优化模组互斥）
 - ⚠️[ProgressBar](<workshop-distill/3846086230-ProgressBar.md>)：读档拆Decode/Link/Build分帧消卡顿；须保原版回退路径 ｜ **⚠️禁**：严禁在不具备完整出错回退的前提下整段替换 DecodeSaveItem
 
-## 九、跨模组冲突、互操作与外部通道（7）
+## 九、跨模组冲突、互操作与外部通道（9）
 
 - [ProbablyMultiplayer](<workshop-distill/3828909239-ProbablyMultiplayer.md>)：联机传物品树片段对端重建；防EncodeItem残留savedItemFeatureList
 - [ElectronicsCompatPatch](<workshop-distill/3832805089-ElectronicsCompatPatch.md>)：软探测滤IsEnabled与LoadError空；暴露能力位供补丁礼让
 - [ModConflictScanner](<workshop-distill/3832823827-ModConflictScanner.md>)：工坊扫描器只查25固定IL靶；红冲突集中在物品名与字体层
 - [WildNetAPI](<workshop-distill/3842773239-WildNetAPI.md>)：ModHelper.Expose/SendMessage零引用互操作+读档DFS环检测
 - [AIStoreManager](<workshop-distill/3845754309-AIStoreManager.md>)：ModHelper.*ModDataFile*消费即删文件收件箱，零能力连外部AI
+- [DeepSpaceCompatPatch](<workshop-distill/3851104026-DeepSpaceCompatPatch.md>)：55 个 Prerequisites 换反射许可(缺失只 Warn 不拒载) + IsModRunning/FindTypeSafe/BindStatic 三段判空 + 运行时 harmony.Patch 返回 bool + L1冲突防护/L2数据桥/L3深度自动化分档 + 每模块 SafeInvoke + CommitPatchBatch 合并同方法补丁；430 处 Patch 调用、17 模块、12 开关。
+- [主流模组1.0.1.5更新姿势十一例](<workshop-distill/主流模组1.0.1.5更新姿势十一例.md>)：11 个 1.0.1.5 之后动过的模组横剖：GameVersions 六种写法(0.46D 判 Legacy 等于没写；1.0.1 / 1.0.1.* 都能过)；82 个工坊 DLL 扫描新 API 采纳率 0(对照 HarmonyLib=74/ModHelper=62)；新系统只有 HiddenStashHelper 被 3 个模组引用；结论是重编译+局部修补，没有 API 迁移。
 - [桥接器与开发框架两例](<workshop-distill/桥接器与开发框架两例.md>)：HTTP桥守IsLoopback+Host+Origin三重边界；_isHost区分宿主
 - ⚠️[模组列表管理五例](<workshop-distill/模组列表管理五例.md>)：只读ModLoader.Mods/IsModEnabled/TrustState；禁碰modOrder/Trust ｜ **⚠️禁**：严禁调用 [ModRestricted(loader-target)]、严禁 ES3.Save(modOrder/modTrust)、严禁像 Mod Preloader 拼 char[] 绕过 ModScanner

@@ -105,6 +105,9 @@
    "3841914295",
    "3845133693"
   ],
+  "17": [
+   "3851104026"
+  ],
   "2": [
    "3828868413",
    "3828893950",
@@ -1503,6 +1506,15 @@
    "batch": 4,
    "done": null,
    "source": "index-table"
+  },
+  "3851104026": {
+   "archive": "3851104026-DeepSpaceCompatPatch",
+   "batch": 17,
+   "done": "2026-12-12",
+   "mb": 0.8,
+   "source": "distill",
+   "subs": 3760,
+   "title": "MoyuWang's Mod Compatibility & Synergy Patch"
   }
  },
  "pending_unsub": [],
@@ -1547,6 +1559,6 @@
   "3846057163": "275MB 甜品店铺美化合集——纯美术",
   "3846301563": "132MB 深空荡铺：可能有你的熟人——纯立绘替换包"
  },
- "updated": "2026-11-28 05:39",
+ "updated": "2026-12-12 15:53",
  "version": 1
 }
